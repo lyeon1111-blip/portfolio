@@ -1,6 +1,6 @@
 /* Hallmark · web version of the NNT print deck · existing system kept: tokens, Pretendard, one blue for the number system · genre: editorial · custom (by request: same look as the deck) */
 /* critique: one message per block, the bold line carries it; screenshots are the proof, so they get the width */
-/* waive 58 (about, contact): a CV table and a link list are reference lists, not prose · waive 7b: white cards are the product screenshots' own surface · waive 67: ERICA, KOSAC, NNT are proper names written as the organisations write them, not styled capitals · waive 24b: spacing copied from the print deck so web and PDF read the same · F7: one numbering device on purpose · answered F15: gaps differ by content type (CV columns, cards, link groups) */
+/* waive 58 (about, contact): a CV table and a link list are reference lists, not prose · waive 7b: white cards are the product screenshots' own surface · waive 67: ERICA, KOSAC, NNT are proper names written as the organisations write them, not styled capitals · waive 24b: spacing copied from the print deck so web and PDF read the same · F7: one numbering device on purpose · answered 42: the footer is the list of live demos, one group per web work, not a site map · answered F15: gaps differ by content type (CV columns, cards, link groups) */
 :root{
   --ink:#111214;--mute:#5F6368;--line:#D5D9DE;--line2:#C9CED5;--blue:#1F4FD1;--bg:#F5F6F7;--body:#2b2e33;--paper:#fff;
   --font:P,system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
