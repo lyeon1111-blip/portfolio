@@ -1,4 +1,4 @@
-// Tabs for the nine works, and the experience details. Without this script every work stays visible on one page.
+// Tabs for the ten works, and the experience details. Without this script every work stays visible on one page.
 (() => {
   const d = document, b = d.body;
   d.documentElement.classList.add('js');
