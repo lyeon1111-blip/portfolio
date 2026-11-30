@@ -315,3 +315,4 @@ video{display:block;width:100%;height:auto;border-radius:var(--r);background:var
 .cert:hover{border-color:var(--ink)}
 .cert:active{opacity:.7}
 .certbig{display:block;max-width:100%;max-height:72dvh;width:auto;margin:0 auto;border-radius:4px;box-shadow:0 2px 12px var(--shade)}
+.bars.cmp .row i{background:var(--line2)}.bars.cmp .row.on i{background:var(--ink)}.bars.cmp .row{grid-template-columns:88px minmax(0,1fr) 52px}
